@@ -1,25 +1,34 @@
-Unit Converter
+ # Unit Converter
+
 A command-line program that converts length, weight and temperature from a menu, shows every result to two decimal places, and handles wrong input without crashing.
 
-Built for: Workora Python Development, Task 1 (Command-Line Unit Converter)
+**Built for:** Workora Python Development, Task 1 (Command-Line Unit Converter)
 
-What it does
-14 conversions in three groups: length, weight and temperature
-One function for each conversion, using exact factors
-Refuses temperatures below absolute zero
-Reads amounts with spaces, minus signs and commas (1,500 and 1,00,000 both work)
-Shows each result to two decimal places
-Wrong menu choices, empty answers and words never crash it; 0 or q quits
-Run it
-Install Python 3.10 or newer.
-Start the menu: python converter.py.
-Make the sample run below: python converter.py --replay data/sample-session.txt.
-Run the checks: python check.py.
-How I checked it
-python check.py runs the checks that came with the task.
-I also ran the replay file to test the full menu, including valid conversions and wrong input.
-I retested repeated selections, comma-separated amounts, and temperatures below absolute zero.
-Sample run
+## What it does
+
+- 14 conversions in three groups: length, weight and temperature
+- One function for each conversion, using exact factors
+- Refuses temperatures below absolute zero
+- Reads amounts with spaces, minus signs and commas (1,500 and 1,00,000 both work)
+- Shows each result to two decimal places
+- Wrong menu choices, empty answers and words never crash it; 0 or q quits
+
+## Run it
+
+1. Install Python 3.10 or newer.
+2. Start the menu: `python converter.py`.
+3. Make the sample run below: `python converter.py --replay data/sample-session.txt`.
+4. Run the checks: `python check.py`.
+
+## How I checked it
+
+- `python check.py` runs the checks that came with the task.
+- I also ran the replay file to test the full menu, including valid conversions and wrong input.
+- I retested repeated selections, comma-separated amounts, and temperatures below absolute zero.
+
+## Sample run
+
+```text
 Unit converter: choose a number, then type the amount.
   Length                       Weight                       Temperature
   1  km to miles               7  kg to pounds             11  Celsius to Fahrenheit
@@ -53,5 +62,8 @@ Enter amount in Kelvin: -5
   Temperature cannot be below absolute zero (0 K).
 Choose a conversion (0 to quit): 0
 Done: 4 conversions. Goodbye.
-What this project taught me
+```
+
+## What this project taught me
+
 This project introduced me to organizing a Python program into focused functions and a menu loop. Handling invalid menu choices and amounts was challenging because the program needed to show an error and continue instead of crashing. Next, I would add more conversion units and improve the menu layout.

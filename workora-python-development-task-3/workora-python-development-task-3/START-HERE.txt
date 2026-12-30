@@ -1,0 +1,87 @@
+WORKORA TASK KIT
+Python Development - Task 3 of 7: Student Grade Book with Classes
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will build a grade book with Python classes: Student and Course objects
+with methods to add marks and work out averages, a grading table from A+ to
+F, a JSON file that keeps everything between runs, and your own unit tests.
+A made-up class of 12 students is ready to load.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-grade-book-guide.pdf
+    What you will build, classes and objects in plain words, how the grade
+    book is saved as JSON, step-by-step help for every TODO (grades, adding
+    a mark safely, averages, courses, to_dict() and from_dict(), your own
+    unit tests), testing, GitHub and the README.
+- starter/
+    The project to build on: gradebook.py (the Student, Course and GradeBook
+    classes: TODO 1 to 5), test_gradebook.py (two example tests; TODO 6 is
+    five of your own), report.py (prints the report, done), data/ (a made-up
+    class of 12 students), check.py (checks your code: python check.py) and
+    README.md (fill it in for GitHub).
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-grade-book-guide.pdf up to "Get the starter running".
+2.  Run python check.py in the starter folder: 2 of the 13 checks pass at
+    the start.
+3.  In gradebook.py, write grade_for() (TODO 1), then Student: add_mark()
+    (TODO 2), average() and grade() (TODO 3).
+4.  Write the Course methods (TODO 4), then to_dict() and from_dict() for
+    saving as JSON (TODO 5).
+5.  In test_gradebook.py, write at least five tests of your own (TODO 6).
+    Run python check.py and python -m unittest -v.
+6.  Work through the test plan, take the screenshots, fill in README.md and
+    push the project to GitHub.
+
+WHAT TO HAND IN
+---------------
+- Your GitHub repository link, with the code, the tests and a README that
+  explains the classes and how to run the tests.
+- Make your GitHub repository public, then open the link in a private
+  (incognito) window before you submit. If GitHub shows "404", the reviewer
+  cannot open it either.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] python check.py passes all 13 checks, and python -m unittest -v runs at
+    least 7 tests, all OK.
+[ ] Bad marks are refused, and a saved grade book loads back exactly the
+    same.
+[ ] README.md explains the classes and how to run the tests.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Python tutorial: classes
+    https://docs.python.org/3/tutorial/classes.html
+    Classes, instances, __init__ and self, and methods: the ideas behind
+    Student and Course.
+- Python docs: json
+    https://docs.python.org/3/library/json.html
+    dumps(), loads() and indent, and the table of which Python types JSON
+    can hold.
+- Python docs: unittest
+    https://docs.python.org/3/library/unittest.html
+    TestCase, assertEqual, assertIsNone and assertRaises, and running python
+    -m unittest -v.
+- pytest: get started
+    https://docs.pytest.org/en/stable/getting-started.html
+    The other tool the task allows: plain assert statements in functions
+    that start with test_.
+
+PLEASE NOTE
+-----------
+- The starter needs Python 3.10 or newer and nothing else: it uses only the
+  standard library, including unittest for the tests.
+- The students, marks and class in the practice file are made up for this
+  kit.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.

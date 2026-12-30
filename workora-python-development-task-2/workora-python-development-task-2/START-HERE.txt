@@ -1,0 +1,90 @@
+WORKORA TASK KIT
+Python Development - Task 2 of 7: Expense Tracker with CSV Files
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will build an expense tracker: a menu to add expenses, a CSV file that
+keeps them between runs, totals by category and by month, and an import that
+reads a messy file of 237 made-up expenses, fixes what it can and reports
+every row it skips and why.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-expense-tracker-guide.pdf
+    What you will build, how a CSV file stores the expenses, the problems in
+    the messy practice file, step-by-step help for every TODO (amounts,
+    dates, categories, saving and loading with the csv module, totals with
+    dictionaries, importing with a report of every skipped row), testing,
+    GitHub and the README with screenshots.
+- starter/
+    The project to build on: expenses.py (reading, checking, saving and
+    adding up: your six TODOs), tracker.py (the menu and command line,
+    done), data/ (the messy practice file, 237 made-up expenses), check.py
+    (checks your code: python check.py) and README.md (fill it in for
+    GitHub).
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-expense-tracker-guide.pdf up to "Get the starter running".
+2.  Run python check.py in the starter folder: 2 of the 15 checks pass at
+    the start.
+3.  In expenses.py, read amounts (TODO 1), dates (TODO 2) and categories
+    (TODO 3).
+4.  Save and load the expenses file with the csv module (TODO 4).
+5.  Add up the totals by category and by month (TODO 5).
+6.  Import the messy file and report the skipped rows (TODO 6). Run python
+    check.py after each TODO.
+7.  Work through the test plan, take the screenshots, fill in README.md and
+    push the project to GitHub.
+
+WHAT TO HAND IN
+---------------
+- Your GitHub repository link, with the code, expenses.csv and a README with
+  screenshots of the menu and the totals.
+- Make your GitHub repository public, then open the link in a private
+  (incognito) window before you submit. If GitHub shows "404", the reviewer
+  cannot open it either.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] python check.py passes all 15 checks.
+[ ] The import of the practice file keeps 217 rows and explains the 20 it
+    skips.
+[ ] README.md has the screenshots and says how to run the tracker.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Python docs: csv
+    https://docs.python.org/3/library/csv.html
+    DictReader and DictWriter, line_num, and why CSV files are opened with
+    newline=''.
+- Python docs: strptime format codes
+    https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes
+    What %Y, %m, %d and %b mean when reading dates such as 05/08/2026 and 5
+    Aug 2026.
+- Python tutorial: dictionaries
+    https://docs.python.org/3/tutorial/datastructures.html#dictionaries
+    Keys and values, get() with a default, and looping over items(): the
+    tools for totals.
+- Python docs: open()
+    https://docs.python.org/3/library/functions.html#open
+    The modes r, w and a, and why a means add to the end instead of starting
+    again.
+- GitHub Docs: basic writing and formatting syntax
+    https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+    How to show a screenshot in README.md, and code blocks between three
+    backticks.
+
+PLEASE NOTE
+-----------
+- The starter needs Python 3.10 or newer and nothing else: it uses only the
+  standard library.
+- Every expense in the practice file is made up for this kit.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.

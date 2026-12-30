@@ -1,0 +1,96 @@
+WORKORA TASK KIT
+Python Development - Task 1 of 7: Command-Line Unit Converter
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will build a command-line unit converter: a menu of 14 conversions
+(length, weight and temperature), one function for each, input checks that
+let nothing crash the program, and results to two decimal places. A replay
+option types saved answers for you, so the sample run for your README is the
+same every time.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-unit-converter-guide.pdf
+    What you will build, how the program is split into three files, exact
+    conversion factors, step-by-step help for every TODO (length and weight,
+    temperature and absolute zero, the menu choice, the amount, two decimal
+    places, the menu loop), testing, GitHub and the README with a sample
+    run.
+- starter/
+    The project to build on: conversions.py (one function per conversion:
+    TODO 1 and 2), menu.py (reading input and the menu loop: TODO 3 to 6),
+    converter.py (starts the program, done), data/ (typed answers for a
+    sample run and for wrong input), check.py (checks your code: python
+    check.py) and README.md (fill it in for GitHub).
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-unit-converter-guide.pdf up to "Get the starter running".
+2.  Install Python 3.10 or newer and VS Code (or use a free online editor).
+    Run python check.py in the starter folder: 2 of the 16 checks pass at
+    the start.
+3.  In conversions.py, write the length and weight functions (TODO 1) and
+    the temperature functions (TODO 2).
+4.  In menu.py, read the menu choice (TODO 3) and the amount (TODO 4), and
+    format the result (TODO 5).
+5.  Write the menu loop (TODO 6). Run python check.py after each TODO.
+6.  Work through the test plan, make the sample run, fill in README.md and
+    push the project to GitHub.
+
+WHAT TO HAND IN
+---------------
+- Your GitHub repository link, with the .py files and a README that shows a
+  sample run.
+- Make your GitHub repository public, then open the link in a private
+  (incognito) window before you submit. If GitHub shows "404", the reviewer
+  cannot open it either.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] python check.py passes all 16 checks.
+[ ] Results show two decimal places; nothing the user types makes the
+    program crash.
+[ ] README.md shows a sample run and says how to run the program.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Python: downloads
+    https://www.python.org/downloads/
+    The official installer for Windows and macOS. On Windows, tick "Add
+    python.exe to PATH".
+- VS Code: getting started with Python
+    https://code.visualstudio.com/docs/python/python-tutorial
+    Installing the Python extension, choosing the interpreter and running a
+    file.
+- Python tutorial: defining functions
+    https://docs.python.org/3/tutorial/controlflow.html#defining-functions
+    def, parameters, return values and docstrings: the shape of every
+    conversion.
+- Python tutorial: errors and exceptions
+    https://docs.python.org/3/tutorial/errors.html
+    try and except, raising ValueError with your own message, and why the
+    order of except blocks matters.
+- Python docs: input()
+    https://docs.python.org/3/library/functions.html#input
+    What input() returns, and the EOFError it raises when the input ends.
+- Python docs: format specification
+    https://docs.python.org/3/library/string.html#formatspec
+    What the .2f in an f-string means, and the other ways to format numbers.
+- NIST: SI Guide, conversion factors
+    https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors
+    The official conversion factors, with the exact ones marked: the source
+    of the numbers in conversions.py.
+
+PLEASE NOTE
+-----------
+- The starter needs Python 3.10 or newer and nothing else: it uses only the
+  standard library.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.

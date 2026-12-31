@@ -1,0 +1,90 @@
+WORKORA TASK KIT
+Python Development - Task 5 of 7: File Organiser Automation Script
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will build a Python script that tidies a messy folder: it sorts every
+loose file into a sub-folder by type, such as Images, Documents and Videos,
+shows a dry run before it changes anything, never overwrites a file, and
+writes every move and every error to a log.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-file-organiser-guide.pdf
+    What you will build, the practice folder and its special cases, the
+    pathlib you need, step-by-step help for every TODO (the sub-folder for a
+    file, the files to sort, a free name, the plan, moving and logging),
+    running it safely, testing, GitHub and the README.
+- starter/
+    The project to build on: organise.py (your five TODOs),
+    make_practice_copy.py (makes a fresh copy of the practice folder to work
+    on, done), data/messy_folder.zip (the practice folder, zipped: tiny
+    made-up files with the tricky cases in it), check.py (checks your code:
+    python check.py) and README.md (fill it in for GitHub).
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-file-organiser-guide.pdf up to "Get the starter running".
+2.  Run python make_practice_copy.py, then python check.py: 2 of the 14
+    checks pass at the start.
+3.  In organise.py, find the sub-folder for a file (TODO 1) and list the
+    files to sort (TODO 2).
+4.  Find a free name for each file (TODO 3) and plan every move (TODO 4).
+5.  Move the files and log each move and error (TODO 5). Run python check.py
+    after each TODO.
+6.  Try a dry run and a real run on the practice copy, work through the test
+    plan, fill in README.md with a sample log and push the project to
+    GitHub.
+
+WHAT TO HAND IN
+---------------
+- Your GitHub repository link, with the code, the README and a sample log.
+- Make your GitHub repository public, then open the link in a private
+  (incognito) window before you submit. If GitHub shows "404", the reviewer
+  cannot open it either.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] python check.py passes all 14 checks, and a dry run changes nothing.
+[ ] A real run on the practice copy moves every loose file and loses none.
+[ ] The README explains how to run the script safely and shows a sample log.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Python docs: pathlib
+    https://docs.python.org/3/library/pathlib.html
+    Path, iterdir(), suffix, stem, mkdir(exist_ok=True) and rename(), with
+    what rename() does when the name is taken on each system.
+- Python docs: shutil
+    https://docs.python.org/3/library/shutil.html
+    shutil.move() for moves between drives, and copytree(), which makes the
+    practice copy.
+- Python docs: argparse
+    https://docs.python.org/3/library/argparse.html
+    Command-line options such as --dry-run, with action store_true for an on
+    or off switch.
+- Microsoft Learn: case sensitivity
+    https://learn.microsoft.com/en-us/windows/wsl/case-sensitivity
+    Why Windows treats LOGO.PNG and logo.png as the same file name, and
+    Linux does not.
+- Python docs: logging HOWTO
+    https://docs.python.org/3/howto/logging.html
+    The standard library's logging module, the tool bigger programs use for
+    a log file.
+
+PLEASE NOTE
+-----------
+- The starter needs Python 3.10 or newer and nothing else: it uses only the
+  standard library.
+- The practice folder is tiny and made up. Run the organiser on the copy
+  that make_practice_copy.py makes, never on a folder of your own files.
+- A move cannot be undone with Ctrl + Z: the log is the record of where each
+  file went.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.

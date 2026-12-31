@@ -1,0 +1,108 @@
+WORKORA TASK KIT
+Python Development - Task 4 of 7: Weather Report from a Public API
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will build a command-line program that asks the free Open-Meteo API for
+the weather: it finds any city by name, fetches the weather now and today's
+forecast, and prints the temperature, the chance of rain and the wind. Every
+request has a timeout, and an unknown city, no internet or a slow answer
+gives a plain message instead of a crash.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-weather-report-guide.pdf
+    What you will build, how a web API works (a request with parameters, a
+    JSON answer), the two Open-Meteo services, step-by-step help for every
+    TODO (one safe request with a timeout, finding the place, the forecast,
+    the report, all together), testing without the internet, keeping API
+    keys out of GitHub, and the README.
+- starter/
+    The project to build on: weather.py (the requests and the report: your
+    five TODOs), offline.py (saved answers for practising without the
+    internet, done), data/saved/ (saved answers in the service's own format,
+    with made-up weather), requirements.txt, check.py (checks your code:
+    python check.py) and README.md (fill it in for GitHub).
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-weather-report-guide.pdf up to "Get the starter running".
+2.  Make a virtual environment, install requests with pip install -r
+    requirements.txt, and run python check.py: 3 of the 15 checks pass at
+    the start.
+3.  In weather.py, write get_json() with a timeout and plain error messages
+    (TODO 1).
+4.  Find the place (TODO 2), get the forecast (TODO 3) and write the report
+    (TODO 4).
+5.  Put them together in weather_for() (TODO 5). Run python check.py after
+    each TODO.
+6.  Try live weather for your own city, work through the test plan, fill in
+    README.md and push the project to GitHub.
+
+WHAT TO HAND IN
+---------------
+- Your GitHub repository link, with the code and a README that shows a
+  sample output.
+- Make your GitHub repository public, then open the link in a private
+  (incognito) window before you submit. If GitHub shows "404", the reviewer
+  cannot open it either.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] python check.py passes all 15 checks, and the program shows live weather
+    for your city.
+[ ] An unknown city, no internet and a slow answer each give a plain
+    message.
+[ ] No API key or other secret is anywhere in the repository.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Open-Meteo: weather forecast API
+    https://open-meteo.com/en/docs
+    Every parameter of the forecast service, the current and daily values,
+    the error answer and the table of weather codes.
+- Open-Meteo: geocoding API
+    https://open-meteo.com/en/docs/geocoding-api
+    Searching a place by name, count, narrowing with a country after a
+    comma, and the fields of each result.
+- Open-Meteo: terms
+    https://open-meteo.com/en/terms
+    Free for non-commercial use within daily, hourly and per-minute limits,
+    and the CC BY 4.0 licence for the data.
+- Open-Meteo: licence
+    https://open-meteo.com/en/licence
+    The data are CC BY 4.0: show Weather data by Open-Meteo.com, with a
+    link, wherever you display them.
+- Requests: quickstart
+    https://requests.readthedocs.io/en/latest/user/quickstart/
+    Passing params, reading .json() and status_code, timeouts, and the
+    errors requests raises.
+- Requests: exceptions
+    https://requests.readthedocs.io/en/latest/api/#exceptions
+    ConnectionError, Timeout, ConnectTimeout and ReadTimeout, and which is a
+    kind of which.
+- Python docs: os.environ
+    https://docs.python.org/3/library/os.html#os.environ
+    Reading a key from an environment variable, for APIs that need one, so
+    it never goes in code.
+- GitHub Docs: removing sensitive data from a repository
+    https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository
+    What to do if a key reaches GitHub: revoke it first, and how to keep
+    secrets out with .gitignore and environment variables.
+
+PLEASE NOTE
+-----------
+- The starter needs Python 3.10 or newer and the requests package (pip
+  install -r requirements.txt).
+- The saved answers in data/saved have the format of the real service, with
+  made-up weather.
+- Open-Meteo is free for non-commercial use and needs no key; please keep to
+  its fair-use limits.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.

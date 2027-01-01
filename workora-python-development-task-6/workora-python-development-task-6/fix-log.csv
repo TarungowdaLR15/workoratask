@@ -1,0 +1,7 @@
+step,rows,fix
+spaces,2,"Removed spaces around values, such as ""Food """
+dates,237,"Read ISO, day-first slash, and written-month date formats"
+amounts,19,"Removed ""Rs"" and thousands commas, then converted text to numbers"
+categories,41,"Fixed capitals and misspellings, and mapped Utilities to Bills, Transport to Travel, and Medical to Health"
+missing amounts,16,Dropped rows with blank or non-numeric amounts
+duplicates,4,Dropped exact duplicate expense rows

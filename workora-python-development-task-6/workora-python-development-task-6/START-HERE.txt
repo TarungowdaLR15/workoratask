@@ -1,0 +1,108 @@
+WORKORA TASK KIT
+Python Development - Task 6 of 7: Spending Analysis with pandas
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will clean the messy expenses file from Task 2 with pandas, keeping a
+log of every fix, then add up the spending by month and by category, draw
+two charts with matplotlib and write five findings in plain language.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-spending-analysis-guide.pdf
+    What you will build, getting the notebook running (Colab, Jupyter or VS
+    Code), how pandas reads the file, help for every TODO (dates, amounts,
+    categories, rows to drop, totals, two charts, five findings), the fix
+    log, and how to hand it in.
+- 2-spending-analysis.ipynb
+    The starter notebook (Colab, Jupyter or VS Code). It runs top to bottom
+    as it is, with seven TODO cells and final checks that show what is still
+    to do.
+- python_expenses_messy_v1.csv
+    The messy file: 237 made-up expenses from August to November 2026, the
+    same file as Task 2. Keep it as it is: the notebook writes the clean
+    copy.
+- README-template.md
+    A README to fill in if you hand in a GitHub repository.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-spending-analysis-guide.pdf up to "Get the notebook running".
+2.  Open 2-spending-analysis.ipynb in Colab, Jupyter or VS Code with the CSV
+    beside it, and run all the cells: the final checks at the bottom show
+    what is still to do.
+3.  Clean the dates, the amounts and the categories, then drop the rows that
+    cannot be used (TODO 1 to TODO 4).
+4.  Add up the spending by category and draw the two charts (TODO 5 and TODO
+    6).
+5.  Write five findings (TODO 7), and run everything again until every final
+    check says OK.
+6.  Hand in your notebook with the charts, the clean CSV and the fix log, on
+    GitHub or in a shared Google Drive folder.
+
+WHAT TO HAND IN
+---------------
+- A link to a public GitHub repository, or to a Google Drive folder shared
+  so that anyone with the link can view it, with your notebook, the two
+  charts, the clean CSV and the fix log.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] The clean CSV has 217 rows: every date read, every amount a number, 8
+    categories and no copies.
+[ ] Two clear charts, the monthly total and the share by category, with
+    titles and labels.
+[ ] Five findings in plain language, and a fix log that lists every change.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- pandas: 10 minutes to pandas
+    https://pandas.pydata.org/docs/user_guide/10min.html
+    A short tour: DataFrames, selecting rows and columns, missing data and
+    grouping.
+- pandas: to_datetime()
+    https://pandas.pydata.org/docs/reference/api/pandas.to_datetime.html
+    Reading dates with format=, errors=coerce, and why mixed formats are
+    risky.
+- pandas: to_numeric()
+    https://pandas.pydata.org/docs/reference/api/pandas.to_numeric.html
+    Turning text into numbers, with NaN for anything that cannot be read.
+- pandas: group by
+    https://pandas.pydata.org/docs/user_guide/groupby.html
+    Splitting rows into groups and adding up each group: totals by month and
+    by category.
+- Matplotlib: bar_label()
+    https://matplotlib.org/stable/api/_as_gen/matplotlib.axes.Axes.bar_label.html
+    Writing the value on each bar of a bar chart.
+- Google Colab: frequently asked questions
+    https://research.google.com/colaboratory/faq.html
+    What Colab is, where your code runs, and why its files do not stay after
+    a session.
+- Project Jupyter: install
+    https://jupyter.org/install
+    Installing and starting Jupyter Notebook on your own computer.
+- GitHub Docs: adding a file to a repository
+    https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository
+    Uploading files in the browser, without the command line, up to 25 MiB
+    each.
+
+PLEASE NOTE
+-----------
+- The expenses are made up. It is the same file as Task 2, so your totals
+  can be compared with your expense tracker.
+- You need Python with pandas and matplotlib (pip install pandas matplotlib
+  notebook), or a Google account for Colab.
+- Colab keeps its files only while the notebook is running: download the
+  clean CSV, the fix log and the charts before you close it.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.
